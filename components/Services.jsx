@@ -15,7 +15,7 @@ export default function Services({ detailed = false }) {
         <div className="section-head">
           <div>
             <div className="eyebrow" data-reveal="fade">01 / Capabilities</div>
-            <SplitText as="h2" className="h2" text="Two disciplines, one aligned studio." />
+            <SplitText as="h2" className="h2" text="Two disciplines, one aligned tech." />
           </div>
           {!detailed && (
             <Link className="link-arrow" href="/services" data-reveal="left">

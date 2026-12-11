@@ -38,7 +38,7 @@ export default function Home() {
                 <SplitText as="h2" className="h2" text="Trusted by founders who care about craft." />
               </div>
               <Link className="link-arrow" href="/about" data-reveal="left">
-                Meet the studio duo <span aria-hidden="true">→</span>
+                Meet the Tech duo <span aria-hidden="true">→</span>
               </Link>
             </div>
 

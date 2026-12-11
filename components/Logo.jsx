@@ -6,7 +6,7 @@ export default function Logo({ href = "/", name = true }) {
   return (
     <Link href={href} className="logo" aria-label={`${site.studio} home`}>
       <span className="logo-chip">
-        <img src="/logo.png" alt="" width="64" height="28" />
+        <img src="/logo.png" alt="" width="84" height="58" />
       </span>
       {/* {name && <span className="logo-name">{site.studio}</span>} */}
     </Link>

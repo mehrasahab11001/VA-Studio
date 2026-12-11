@@ -5,7 +5,7 @@ export default function Process() {
   return (
     <section id="process" className="section section-alt">
       <div className="container">
-        <div className="eyebrow" data-reveal="fade">03 / Process</div>
+        <div className="eyebrow" data-reveal="fade">02 / Process</div>
         <SplitText as="h2" className="h2" text="Simple, clear, on time." />
 
         <div className="steps">

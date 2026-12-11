@@ -20,16 +20,6 @@ export default function Team({ showHeading = true }) {
         <div className="grid-2" data-stagger>
           {team.map((p) => (
             <TiltCard key={p.name} className="card person" max={7}>
-              <div className="person-photo">
-                {p.photo ? (
-                  <img src={p.photo} alt={p.name} loading="lazy" />
-                ) : (
-                  <div className="cover-ph" aria-hidden="true">
-                    <span>{p.name.split(" ").map((w) => w[0]).join("").slice(0, 2)}</span>
-                    <small>{p.role}</small>
-                  </div>
-                )}
-              </div>
               <div className="person-body">
                 <span className="tag">{p.role}</span>
                 <h3>{p.name}</h3>

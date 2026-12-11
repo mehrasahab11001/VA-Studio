@@ -11,11 +11,11 @@ export const metadata = {
     template: `%s | ${site.studio}`,
   },
   description:
-    "Freelance studio duo specializing in high-converting Next.js websites and strategic social media growth.",
+    "Freelance tech duo specializing in high-converting Next.js websites and strategic social media growth.",
 };
 
 export const viewport = {
-  themeColor: "#050816",
+  themeColor: "#f4f7fc",
   width: "device-width",
   initialScale: 1,
 };

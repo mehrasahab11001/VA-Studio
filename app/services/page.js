@@ -28,7 +28,7 @@ export default function ServicesPage() {
 
       <Services detailed />
 
-      <section className="section">
+      {/* <section className="section">
         <div className="container">
           <div className="eyebrow" data-reveal="fade">02 / Engagement models</div>
           <SplitText as="h2" className="h2" text="Clear scopes, transparent investment." />
@@ -66,7 +66,7 @@ export default function ServicesPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <Process />
 
@@ -74,7 +74,7 @@ export default function ServicesPage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <div className="eyebrow" data-reveal="fade">04 / FAQ</div>
+              <div className="eyebrow" data-reveal="fade">03 / FAQ</div>
               <SplitText as="h2" className="h2" text="Common questions, answered." />
             </div>
           </div>

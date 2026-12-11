@@ -7,7 +7,7 @@ import { principles, site, stats, testimonials } from "@/data/site";
 
 export const metadata = {
   title: "About Us",
-  description: "Meet the two-person web development and social media studio behind VA Studio.",
+  description: "Meet the two-person web development and social media tech behind VA Tech.",
 };
 
 export default function AboutPage() {
@@ -16,7 +16,7 @@ export default function AboutPage() {
       <PageHeader
         crumb="About"
         badge={site.location}
-        eyebrow="The studio"
+        eyebrow="The tech"
         title="Two specialists. One cohesive digital presence."
         accent={["One", "cohesive"]}
         lead="Traditional agencies separate the people who build your website from the people who run your social feeds. We keep both under one roof so your brand speaks one clear language."

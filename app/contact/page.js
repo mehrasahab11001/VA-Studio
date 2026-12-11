@@ -6,7 +6,7 @@ import { faqs, site } from "@/data/site";
 
 export const metadata = {
   title: "Start a Project",
-  description: "Get in touch with VA Studio for custom website development or social media management.",
+  description: "Get in touch with VA Tech for custom website development or social media management.",
 };
 
 export default function ContactPage() {

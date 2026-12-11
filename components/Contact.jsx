@@ -82,7 +82,7 @@ export default function Contact({ standalone = false }) {
               </select>
             </label>
 
-            <div className="form-group">
+            {/* <div className="form-group">
               <span className="form-label">Estimated budget</span>
               <div className="budget-pills" role="group" aria-label="Estimated budget">
                 {budgets.map((b) => (
@@ -97,7 +97,7 @@ export default function Contact({ standalone = false }) {
                   </button>
                 ))}
               </div>
-            </div>
+            </div> */}
 
             <label>
               Project details

@@ -130,7 +130,7 @@ export default function HeroScene() {
         <pointLight position={[-4, -2, 4]} intensity={40} color="#2bc0ff" />
         <Monogram />
         <Orbs />
-        <Sparkles count={70} scale={[11, 6, 4]} size={3} speed={0.4} color="#7fe3ff" opacity={0.7} />
+        <Sparkles count={65} scale={[11, 6, 4]} size={3.2} speed={0.4} color="#0a7bff" opacity={0.45} />
         <Environment resolution={256}>
           <group rotation={[-Math.PI / 3, 0, 1]}>
             <Lightformer form="rect" intensity={4} position={[0, 5, -9]} scale={[10, 10, 1]} color="#6fd0ff" />

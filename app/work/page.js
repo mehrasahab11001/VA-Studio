@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 
 export const metadata = {
   title: "Work & Case Studies",
-  description: "Selected website development and social media management case studies by VA Studio.",
+  description: "Selected website development and social media management case studies by VA Tech.",
 };
 
 export default function WorkPage() {

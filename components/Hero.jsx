@@ -96,7 +96,7 @@ export default function Hero() {
             <SplitText text="Socials that keep them." by="char" animate={false} as="span" className="block" />
           </h1>
           <p className="hero-sub">
-            We&apos;re {site.studio}—a focused two-person studio combining high-speed Next.js web
+            We&apos;re {site.studio}—a focused two-person tech combining high-speed Next.js web
             engineering with scroll-stopping social media management, end to end.
           </p>
           <div className="hero-cta">
